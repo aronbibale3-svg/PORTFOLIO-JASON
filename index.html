@@ -192,6 +192,21 @@ footer{border-top:1px solid var(--line);padding:25px 0}
 
 .page{display:none}
 .page.active{display:block}
+
+/* E5 synthesis page */
+.e5-synth .e5-note{padding:18px;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:12px;background:var(--card);color:var(--text);line-height:1.65;margin-bottom:22px}
+.e5-synth .e5-actions{margin:18px 0 28px}
+.e5-synth .e5-overflow{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.e5-synth table{width:100%;min-width:760px;border-collapse:collapse;color:var(--text)}
+.e5-synth th,.e5-synth td{padding:13px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.5}
+.e5-synth th{background:var(--bg2);font-size:13px;color:var(--blue)}
+.e5-synth td{font-size:13px;color:var(--muted)}
+.e5-synth td strong{color:var(--text)}
+.e5-synth .e5-state{font-weight:700;color:var(--green)}
+.e5-synth .e5-state-open{font-weight:700;color:var(--gold)}
+.e5-synth .e5-pdf{display:block;width:100%;height:min(84vh,950px);min-height:650px;border:1px solid var(--line);border-radius:14px;background:#fff;margin-top:16px}
+.e5-synth .e5-small{font-size:13px;color:var(--muted);line-height:1.6}
+@media(max-width:700px){.e5-synth .e5-pdf{height:680px;min-height:0}}
 </style>
 </head>
 
@@ -207,6 +222,7 @@ footer{border-top:1px solid var(--line);padding:25px 0}
             <button onclick="showPage('apropos')">À propos</button>
             <button onclick="showPage('realisations')">Réalisations</button>
             <button onclick="showPage('competences')">Compétences</button>
+            <button onclick="showPage('e5-tableau')">Tableau E5</button>
             <button onclick="showPage('veille')">Veille</button>
             <button onclick="showPage('contact')">Contact</button>
         </div>
@@ -1175,6 +1191,32 @@ footer{border-top:1px solid var(--line);padding:25px 0}
 
 <!-- ================= VEILLE TECHNOLOGIQUE ================= -->
 
+<section id="e5-tableau" class="page">
+    <section class="page-header container">
+        <p class="eyebrow">06 · ÉPREUVE E5</p>
+        <h1>Tableau officiel de synthèse</h1>
+        <p>Tableau établi à partir de mes réalisations présentées dans ce portfolio.</p>
+    </section>
+    <section class="section container e5-synth">
+        <div class="e5-note"><strong>Brouillon à vérifier avant remise.</strong> Le portfolio renseigne le nom, le CFA ITIS et l’option SISR. Il ne donne pas le numéro candidat, l’URL publique ni les dates de VirtualBox, de Packet Tracer, du portfolio ou du stage. Le stage JCK est placé provisoirement dans la partie « première année » : confirme l’année à partir de ta convention. La partie « seconde année en milieu professionnel » reste vide, faute de réalisation indiquée.</div>
+        <div class="buttons e5-actions"><a class="btn primary" href="Tableau_E5_Jason_Tassoua-Liboukou_brouillon.pdf" download>Télécharger le tableau E5 (PDF)</a></div>
+        <h2>Correspondance avec les réalisations du portfolio</h2>
+        <div class="e5-overflow"><table><thead><tr><th>Réalisation</th><th>Preuves décrites</th><th>Compétences cochées</th><th>Période</th></tr></thead><tbody>
+        <tr><td><strong>Machines virtuelles avec VirtualBox</strong><br>Formation · Projet Medilog SP1</td><td>Création et paramétrage des machines, plan IP (192.168.30.10 et .20 / masque 255.255.255.0), snapshots. Le portfolio indique que des captures et vérifications restent à joindre.</td><td>C1 Gérer le patrimoine<br>C4 Travailler en mode projet</td><td class="e5-state-open">Dates à compléter</td></tr>
+        <tr><td><strong>Maquette réseau multisite Medilog</strong><br>Formation · Cisco Packet Tracer</td><td>Sites de Melun, Montereau et Fontainebleau; routeurs, switches, postes et configuration IP. Le portfolio indique que le schéma et les tests restent à joindre.</td><td>C1 Gérer le patrimoine<br>C4 Travailler en mode projet</td><td class="e5-state-open">Dates à compléter</td></tr>
+        <tr><td><strong>Portfolio E5</strong><br>Réalisation personnelle</td><td>Support numérique présentant le parcours et les projets; le portfolio fait lui-même le lien entre réalisations et compétences.</td><td>C3 Présence en ligne<br>C4 Mode projet<br>C6 Développement professionnel</td><td class="e5-state-open">Dates à compléter</td></tr>
+        <tr><td><strong>Veille : IA dans les jeux vidéo</strong></td><td>Méthode de veille et deux fiches avec sources, résumé, technologies et impacts.</td><td>C6 Développement professionnel</td><td>22/09/2026 au 14/10/2026</td></tr>
+        <tr><td><strong>Stage chez JCK</strong><br>Entreprise</td><td>Installation de logiciels sur postes, préparation des postes et respect des consignes.</td><td>C5 Mettre à disposition un service informatique</td><td class="e5-state-open">Dates et année à confirmer</td></tr>
+        <tr><td><strong>C2 · Répondre aux incidents</strong></td><td>Le portfolio indique que cette compétence est « en cours de développement »; aucune réalisation correspondante n’est décrite.</td><td class="e5-state-open">Non cochée</td><td>—</td></tr>
+        </tbody></table></div>
+        <p class="e5-small">Les cases cochées reprennent le tableau « Réalisations ↔ compétences » déjà présent dans le portfolio. Ajoute les captures/schémas/tests mentionnés dans les fiches. Le numéro candidat et l’URL publique sont à renseigner avant le dépôt.</p>
+        <h2>Aperçu du tableau officiel</h2>
+        <object class="e5-pdf" data="Tableau_E5_Jason_Tassoua-Liboukou_brouillon.pdf" type="application/pdf" aria-label="Aperçu du tableau officiel de synthèse E5">
+            <p>Le navigateur ne peut pas afficher le PDF. <a href="Tableau_E5_Jason_Tassoua-Liboukou_brouillon.pdf">Télécharge le tableau E5.</a></p>
+        </object>
+    </section>
+</section>
+
 <section id="veille" class="page">
 
     <section class="page-header container">
@@ -1494,6 +1536,7 @@ const NAV = {
     'tp-vlan': 'Réalisations',
     stage: 'Réalisations',
     competences: 'Compétences',
+    'e5-tableau': 'Tableau E5',
     veille: 'Veille',
     contact: 'Contact'
 };
